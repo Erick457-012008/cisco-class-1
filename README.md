@@ -212,3 +212,20 @@ A switch works at Layer 2, so it only needs an IP address for remote management.
 ### ping IP address
 
 1. Switch# ping "ip address here"
+
+## Configuring interfaces on a router
+
+### Entering the gigabitEthernet ports
+1. R1> enable
+2. R# config t
+3. R1(config)# interface gigabitEthernet "port number here"
+4. R1(config-if)#
+
+### Assigning a Ip address 
+1. R1(config-if)# Ip address "Ip address and Subnet Mask goes here"
+2. R1(config-if)# No shutdown
+3. R1(config-if)# exit
+
+## To verify interface configuration
+1. R1> enable
+2. R1# show ip interface brief
